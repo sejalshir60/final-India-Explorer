@@ -26,5 +26,5 @@ npm install
 npm start
 ```
 
-4. Open `http://localhost:5000` in your browser.
+4. Live demo- https://final-india-explorer-1.onrender.com
 
