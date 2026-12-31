@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>India Explorer: states, food, festivals and places</title>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Playfair+Display&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+<header id="top">
+  <h1>India Explorer</h1>
+  <p>A Journey Through Time and Culture</p>
+</header>
+<div class="search-section">
+  <input id="search" type="search" placeholder="Search for food, clothing, dance, etc..." aria-label="Search states">
+</div>
+<main>
+  <section id="states">
+    <h2>Explore the states</h2>
+    <div id="filters"></div>
+    <div id="cards"></div>
+    <p id="empty" hidden>No match. Try another word, or ask the guide.</p>
+  </section>
+</main>
+<dialog id="detail"></dialog>
+<footer>&copy; 2026 India Explorer. Preserving culture, one state at a time.</footer>
+
+<button id="chat-toggle" aria-label="Open chat">💬</button>
+<div id="chat" hidden>
+  <div class="chat-head">India guide <button id="chat-close" aria-label="Close chat">&times;</button></div>
+  <div id="messages" aria-live="polite"></div>
+  <form id="chat-form"><input id="chat-input" maxlength="1000" placeholder="Ask about a place or dish" aria-label="Your question" required><button>Send</button></form>
+</div>
+<script src="app.js"></script>
+<script src="chatbot.js"></script>
+</body>
+</html>

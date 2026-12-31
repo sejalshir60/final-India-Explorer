@@ -1,0 +1,7 @@
+{
+  "name": "india-explorer",
+  "version": "2.0.0",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "dotenv": "^17.4.2", "express": "^5.2.1" }
+}
